@@ -2578,5 +2578,25 @@
     "libraries": [
       "net.fabricmc:intermediary:0.0.0"
     ]
+  },
+  "26.3-snapshot-7": {
+    "libraries": [
+      "net.fabricmc:intermediary:0.0.0"
+    ]
+  },
+  "26.3-snapshot-8": {
+    "libraries": [
+      "net.fabricmc:intermediary:0.0.0"
+    ]
+  },
+  "26.3-snapshot-9": {
+    "libraries": [
+      "net.fabricmc:intermediary:0.0.0"
+    ]
+  },
+  "26.3-snapshot-10": {
+    "libraries": [
+      "net.fabricmc:intermediary:0.0.0"
+    ]
   }
 }

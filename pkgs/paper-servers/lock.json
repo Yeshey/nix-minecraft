@@ -22623,6 +22623,126 @@
     "87": {
       "url": "https://fill-data.papermc.io/v1/objects/3ab7536642d04c504a06fe43174b8a94f8c5f25d5847d4672212413f6e54b906/paper-26.2-87.jar",
       "sha256": "3ab7536642d04c504a06fe43174b8a94f8c5f25d5847d4672212413f6e54b906"
+    },
+    "88": {
+      "url": "https://fill-data.papermc.io/v1/objects/9c99c5082eee7a95104ed3c98f94051391fbe6876e8569593bbb187b090c0d2e/paper-26.2-88.jar",
+      "sha256": "9c99c5082eee7a95104ed3c98f94051391fbe6876e8569593bbb187b090c0d2e"
+    },
+    "89": {
+      "url": "https://fill-data.papermc.io/v1/objects/a6ff5281e99971eb301d2a95c18a52da9c613b67d8c4df5d8f209f46e17005a2/paper-26.2-89.jar",
+      "sha256": "a6ff5281e99971eb301d2a95c18a52da9c613b67d8c4df5d8f209f46e17005a2"
+    },
+    "90": {
+      "url": "https://fill-data.papermc.io/v1/objects/26cfb1f2b6b28f317505e5ae353554971fa6e7aad9aad3e70e1a120b9a07510c/paper-26.2-90.jar",
+      "sha256": "26cfb1f2b6b28f317505e5ae353554971fa6e7aad9aad3e70e1a120b9a07510c"
+    },
+    "91": {
+      "url": "https://fill-data.papermc.io/v1/objects/0e824dffed28a61ae716ed3991f291b9ed594e0446262ea8c178a17c8dbb82ba/paper-26.2-91.jar",
+      "sha256": "0e824dffed28a61ae716ed3991f291b9ed594e0446262ea8c178a17c8dbb82ba"
+    },
+    "92": {
+      "url": "https://fill-data.papermc.io/v1/objects/059d00bbce0fa1707739618b3276f5c80b9655dc0f964306fa799a9c7cb01cc2/paper-26.2-92.jar",
+      "sha256": "059d00bbce0fa1707739618b3276f5c80b9655dc0f964306fa799a9c7cb01cc2"
+    },
+    "93": {
+      "url": "https://fill-data.papermc.io/v1/objects/7b80cb066dac1f4726561a460e571b6e196ee072b0dd64c886221773661654fa/paper-26.2-93.jar",
+      "sha256": "7b80cb066dac1f4726561a460e571b6e196ee072b0dd64c886221773661654fa"
+    },
+    "94": {
+      "url": "https://fill-data.papermc.io/v1/objects/d4bd14ae68ec497fcefa46e12d7cbceccb6a0235f22f0a8d75bb27bb5737aa8c/paper-26.2-94.jar",
+      "sha256": "d4bd14ae68ec497fcefa46e12d7cbceccb6a0235f22f0a8d75bb27bb5737aa8c"
+    },
+    "96": {
+      "url": "https://fill-data.papermc.io/v1/objects/92233eba3e9ce72dee0dd4590ca67428d214946e5d5980e0f36dd34c3a55a43e/paper-26.2-96.jar",
+      "sha256": "92233eba3e9ce72dee0dd4590ca67428d214946e5d5980e0f36dd34c3a55a43e"
+    },
+    "97": {
+      "url": "https://fill-data.papermc.io/v1/objects/9dea3e3739526e021692c679a737deecf3d001af2cd1e5d4f18ca9956d23d459/paper-26.2-97.jar",
+      "sha256": "9dea3e3739526e021692c679a737deecf3d001af2cd1e5d4f18ca9956d23d459"
+    },
+    "98": {
+      "url": "https://fill-data.papermc.io/v1/objects/2abeb808d2a42868251072045891e9a4b67a72b6f0c7994e631b9e64caa3c6e6/paper-26.2-98.jar",
+      "sha256": "2abeb808d2a42868251072045891e9a4b67a72b6f0c7994e631b9e64caa3c6e6"
+    },
+    "99": {
+      "url": "https://fill-data.papermc.io/v1/objects/97ac7e0eab73b792607566ca94f94e13e51796ab1286db03f183f769c3584d5e/paper-26.2-99.jar",
+      "sha256": "97ac7e0eab73b792607566ca94f94e13e51796ab1286db03f183f769c3584d5e"
+    },
+    "100": {
+      "url": "https://fill-data.papermc.io/v1/objects/5953a1f1deaa3572be420c3a5b18406c4b752412a78be4acab7c8b467633caed/paper-26.2-100.jar",
+      "sha256": "5953a1f1deaa3572be420c3a5b18406c4b752412a78be4acab7c8b467633caed"
+    },
+    "101": {
+      "url": "https://fill-data.papermc.io/v1/objects/7164a3394aff8d647acd61ede3df4f7f8f58ba5f2da7e47752f458e97e7a9c3d/paper-26.2-101.jar",
+      "sha256": "7164a3394aff8d647acd61ede3df4f7f8f58ba5f2da7e47752f458e97e7a9c3d"
+    },
+    "102": {
+      "url": "https://fill-data.papermc.io/v1/objects/5c8426ef4e6386b024b2ead6da576b7a63e5681323eeec92def0605f7f46ffd2/paper-26.2-102.jar",
+      "sha256": "5c8426ef4e6386b024b2ead6da576b7a63e5681323eeec92def0605f7f46ffd2"
+    },
+    "103": {
+      "url": "https://fill-data.papermc.io/v1/objects/3a717f68e330212219497cd3e224d76f175f14cc5d474c82a1c7cb354d6eca68/paper-26.2-103.jar",
+      "sha256": "3a717f68e330212219497cd3e224d76f175f14cc5d474c82a1c7cb354d6eca68"
+    },
+    "104": {
+      "url": "https://fill-data.papermc.io/v1/objects/9817b5cdee2586a8bbccd2edeb9c4f4b7b05ea358a7726e78e2d60345b636fa2/paper-26.2-104.jar",
+      "sha256": "9817b5cdee2586a8bbccd2edeb9c4f4b7b05ea358a7726e78e2d60345b636fa2"
+    },
+    "105": {
+      "url": "https://fill-data.papermc.io/v1/objects/33554cd798581e691d76a059cdeeb0b60dae83e01268a65cd03711e16bc3a09d/paper-26.2-105.jar",
+      "sha256": "33554cd798581e691d76a059cdeeb0b60dae83e01268a65cd03711e16bc3a09d"
+    },
+    "106": {
+      "url": "https://fill-data.papermc.io/v1/objects/5b017d26b63486340db425cb49c961b1ae8ca5b73202fb3d11aca63516394604/paper-26.2-106.jar",
+      "sha256": "5b017d26b63486340db425cb49c961b1ae8ca5b73202fb3d11aca63516394604"
+    },
+    "107": {
+      "url": "https://fill-data.papermc.io/v1/objects/f8b0fd6fd106003d2e987e24bdc29c2bef1b3b7353a0d6985c4fe352ae3e597e/paper-26.2-107.jar",
+      "sha256": "f8b0fd6fd106003d2e987e24bdc29c2bef1b3b7353a0d6985c4fe352ae3e597e"
+    },
+    "109": {
+      "url": "https://fill-data.papermc.io/v1/objects/335ae6192f2175c70d374fddaa5d065ae9d089d787de01ebbbdfb573e67dcc15/paper-26.2-109.jar",
+      "sha256": "335ae6192f2175c70d374fddaa5d065ae9d089d787de01ebbbdfb573e67dcc15"
+    },
+    "110": {
+      "url": "https://fill-data.papermc.io/v1/objects/7de75c54fed01116270a1b28ca9ba2a2f625907b92938587c677db0bea96a5d8/paper-26.2-110.jar",
+      "sha256": "7de75c54fed01116270a1b28ca9ba2a2f625907b92938587c677db0bea96a5d8"
+    },
+    "111": {
+      "url": "https://fill-data.papermc.io/v1/objects/3ec81e3ea50cc6090b94aab024491846a202702e8a874308a5d7510f6b3aa012/paper-26.2-111.jar",
+      "sha256": "3ec81e3ea50cc6090b94aab024491846a202702e8a874308a5d7510f6b3aa012"
+    },
+    "112": {
+      "url": "https://fill-data.papermc.io/v1/objects/bd3a58cf96874e5ea6643f5f6fe9b4f5bf9e34b795fa078c2f0ee8b98b2f907e/paper-26.2-112.jar",
+      "sha256": "bd3a58cf96874e5ea6643f5f6fe9b4f5bf9e34b795fa078c2f0ee8b98b2f907e"
+    },
+    "115": {
+      "url": "https://fill-data.papermc.io/v1/objects/cf7d76a1db8299663456257906bd257db9da67973d18409c1175879df69b193b/paper-26.2-115.jar",
+      "sha256": "cf7d76a1db8299663456257906bd257db9da67973d18409c1175879df69b193b"
+    },
+    "116": {
+      "url": "https://fill-data.papermc.io/v1/objects/17eee738bc0f6b747646be4199672c4efcb2084efd7e291ec5254a45d5ae6f2e/paper-26.2-116.jar",
+      "sha256": "17eee738bc0f6b747646be4199672c4efcb2084efd7e291ec5254a45d5ae6f2e"
+    },
+    "117": {
+      "url": "https://fill-data.papermc.io/v1/objects/9ca2ca85710571ef5b6550a12e08d61c2ea16c06459a5b85972197d9d9fdaa93/paper-26.2-117.jar",
+      "sha256": "9ca2ca85710571ef5b6550a12e08d61c2ea16c06459a5b85972197d9d9fdaa93"
+    },
+    "118": {
+      "url": "https://fill-data.papermc.io/v1/objects/1fdb86222a567800f4f4b61104ff565284f9f5c891190fec20a80d41eb985108/paper-26.2-118.jar",
+      "sha256": "1fdb86222a567800f4f4b61104ff565284f9f5c891190fec20a80d41eb985108"
+    },
+    "119": {
+      "url": "https://fill-data.papermc.io/v1/objects/a8c9140c3075bd7c04973e9cdc491b21bfe6bad472b674ef932a4ae0fec19629/paper-26.2-119.jar",
+      "sha256": "a8c9140c3075bd7c04973e9cdc491b21bfe6bad472b674ef932a4ae0fec19629"
+    },
+    "120": {
+      "url": "https://fill-data.papermc.io/v1/objects/2d1a4c3e5152171c3ef327a8ae10baeae44d6c13b4620bc2578cc15ea6c6ab47/paper-26.2-120.jar",
+      "sha256": "2d1a4c3e5152171c3ef327a8ae10baeae44d6c13b4620bc2578cc15ea6c6ab47"
+    },
+    "121": {
+      "url": "https://fill-data.papermc.io/v1/objects/0de30efb024bc8b83c9c7d507d11802897ad8056b6110ec09fe1a91d126ccb54/paper-26.2-121.jar",
+      "sha256": "0de30efb024bc8b83c9c7d507d11802897ad8056b6110ec09fe1a91d126ccb54"
     }
   },
   "26.2-rc-2": {
