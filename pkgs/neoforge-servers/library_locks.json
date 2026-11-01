@@ -339,6 +339,10 @@
     "hash": "sha1-KvLwIdjgKgIg3CenpytGZtZtRMo=",
     "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar"
   },
+  "net.fabricmc:sponge-mixin:0.16.4+mixin.0.8.7": {
+    "hash": "sha1-JtAfBWerRunKDS7YnQ7MEarb1DM=",
+    "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar"
+  },
   "net.fabricmc:sponge-mixin:0.16.5+mixin.0.8.7": {
     "hash": "sha1-gPw6n1kmc86of0zXAvh5kcbJ/k0=",
     "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar"
@@ -346,6 +350,10 @@
   "net.fabricmc:sponge-mixin:0.17.3+mixin.0.8.7": {
     "hash": "sha1-QcSjmEqA9GeedZ+59JVYesxc2sc=",
     "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar"
+  },
+  "net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7": {
+    "hash": "sha1-X2bMn1m476qUIVWj1aMFmb9mQN0=",
+    "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar"
   },
   "net.jodah:typetools:0.6.3": {
     "hash": "sha1-oBqqbdrqnsB+xPIJSHt6RqUmKDo=",
@@ -443,6 +451,10 @@
     "hash": "sha1-LTVzdafqlKHKhgQtSPpPcZpVKJQ=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/11.0.16/earlydisplay-11.0.16.jar"
   },
+  "net.neoforged.fancymodloader:earlydisplay:12.0.12": {
+    "hash": "sha1-CENzh/01AzseoNP6x8woztTv3Gs=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/12.0.12/earlydisplay-12.0.12.jar"
+  },
   "net.neoforged.fancymodloader:earlydisplay:2.0.17@jar": {
     "hash": "sha1-1q8T4SkOecfkUBoJfN0b1QUx9fM=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/2.0.17/earlydisplay-2.0.17.jar"
@@ -511,6 +523,10 @@
     "hash": "sha1-yyr88VZyGA7KHEmxybEgiVHvMi4=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/4.0.44/earlydisplay-4.0.44.jar"
   },
+  "net.neoforged.fancymodloader:earlydisplay:4.0.45": {
+    "hash": "sha1-3HqLE3AFTdDi1wwdtN30CSeTwRU=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/4.0.45/earlydisplay-4.0.45.jar"
+  },
   "net.neoforged.fancymodloader:earlydisplay:5.0.6": {
     "hash": "sha1-6ovyMpomttvYVGaOvUot86lVknk=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/5.0.6/earlydisplay-5.0.6.jar"
@@ -562,6 +578,10 @@
   "net.neoforged.fancymodloader:loader:11.0.16": {
     "hash": "sha1-QtO/6tC6OqicfUWsKRFd78mWchk=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.16/loader-11.0.16.jar"
+  },
+  "net.neoforged.fancymodloader:loader:12.0.12": {
+    "hash": "sha1-8JeiXWKJqgsonnzbbeg6XIxy934=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/12.0.12/loader-12.0.12.jar"
   },
   "net.neoforged.fancymodloader:loader:2.0.17@jar": {
     "hash": "sha1-4YfpSd6hRyaSTChO+L9tUeTIdSY=",
@@ -630,6 +650,10 @@
   "net.neoforged.fancymodloader:loader:4.0.44": {
     "hash": "sha1-Y0M2CLaDAqRC49uoeIDlT0LqBYM=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar"
+  },
+  "net.neoforged.fancymodloader:loader:4.0.45": {
+    "hash": "sha1-SglowuxiNNWOCp7Zesr8CMyPM7U=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar"
   },
   "net.neoforged.fancymodloader:loader:5.0.6": {
     "hash": "sha1-Mu5r085BDWr8aMjmZUqWYnLu5YI=",
@@ -819,6 +843,10 @@
     "hash": "sha1-CTRNocm6t2Bk9ISg1ZIaHKKQpxY=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarMetadata/0.5.1/JarJarMetadata-0.5.1.jar"
   },
+  "net.neoforged:JarJarMetadata:0.5.3": {
+    "hash": "sha1-/0DBzXIdB2FdglxbvydwWy4yWO0=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarMetadata/0.5.3/JarJarMetadata-0.5.3.jar"
+  },
   "net.neoforged:JarJarSelector:0.4.0@jar": {
     "hash": "sha1-Ei+j/iHaGgrOgyNwkZdhbNtNFBY=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.4.0/JarJarSelector-0.4.0.jar"
@@ -838,6 +866,10 @@
   "net.neoforged:JarJarSelector:0.5.1": {
     "hash": "sha1-+2IO4eFksNTlJ3Wd9pMXI3xREz0=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.5.1/JarJarSelector-0.5.1.jar"
+  },
+  "net.neoforged:JarJarSelector:0.5.3": {
+    "hash": "sha1-a4Raq41cjnIbTjzTD5dyK3+ARLE=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.5.3/JarJarSelector-0.5.3.jar"
   },
   "net.neoforged:accesstransformers:10.0.1": {
     "hash": "sha1-/YO1cl926ukRXpNV+hxFampEFAA=",
@@ -951,6 +983,10 @@
     "hash": "sha1-I1CVhdemo5fpZrBFc312SDnXsJU=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/20.4.251/neoforge-20.4.251-universal.jar"
   },
+  "net.neoforged:neoforge:20.4.253:universal": {
+    "hash": "sha1-h1df+DlXNiBRovZKxRcPNujvaZY=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/20.4.253/neoforge-20.4.253-universal.jar"
+  },
   "net.neoforged:neoforge:20.6.115:universal": {
     "hash": "sha1-2U7RKISUxPCoNPWZD87Z/DUHJR4=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/20.6.115/neoforge-20.6.115-universal.jar"
@@ -1050,6 +1086,10 @@
   "net.neoforged:neoforge:20.6.141:universal": {
     "hash": "sha1-MVBSLpdYE/SBCv4xkNPNM7C3OWs=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/20.6.141/neoforge-20.6.141-universal.jar"
+  },
+  "net.neoforged:neoforge:20.6.144:universal": {
+    "hash": "sha1-jhBuEW7zGwo/dbZxstUn7GFwFTs=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/20.6.144/neoforge-20.6.144-universal.jar"
   },
   "net.neoforged:neoforge:21.0.143:universal": {
     "hash": "sha1-hc8rP5VaRkRMnJ4NjQ3TK1IVIHk=",
@@ -1815,9 +1855,53 @@
     "hash": "sha1-RuAuF9VYuta2elophfazqvWHC/A=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.252/neoforge-21.1.252-universal.jar"
   },
+  "net.neoforged:neoforge:21.1.253:universal": {
+    "hash": "sha1-N/GWzVLoWju11I9A+LfRPCmgDss=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.253/neoforge-21.1.253-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.254:universal": {
+    "hash": "sha1-Kto8E8DRiBnlUu4lqWqR6FdHIag=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.254/neoforge-21.1.254-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.255:universal": {
+    "hash": "sha1-u7PplNsiARI2Qn6O4d7ooI9kFF0=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.255/neoforge-21.1.255-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.256:universal": {
+    "hash": "sha1-N7szcCNVMqWeJYzryOjwZiiMRUM=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.256/neoforge-21.1.256-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.257:universal": {
+    "hash": "sha1-OJFd3aWJyvQOqTt4V4PEoqWFr/w=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.257/neoforge-21.1.257-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.258:universal": {
+    "hash": "sha1-B1A0aptjU/VyBJ+MI3w5z4Gekt0=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.258/neoforge-21.1.258-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.259:universal": {
+    "hash": "sha1-E0/ZBJuxHb/xRxLqBV/ESv+jLvw=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.259/neoforge-21.1.259-universal.jar"
+  },
   "net.neoforged:neoforge:21.1.25:universal": {
     "hash": "sha1-zpouh1HRAVcU5ZeQa3A1Kdv+hbY=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.25/neoforge-21.1.25-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.262:universal": {
+    "hash": "sha1-kDhovprMlDTtz8vudzUTUnWFIGg=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.262/neoforge-21.1.262-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.263:universal": {
+    "hash": "sha1-AJMi3KV8nPsdcX4r91/GQnkOeqo=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.263/neoforge-21.1.263-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.264:universal": {
+    "hash": "sha1-ptPJ0MNjdQAH9cq8jfKUkLnyal0=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.264/neoforge-21.1.264-universal.jar"
+  },
+  "net.neoforged:neoforge:21.1.265:universal": {
+    "hash": "sha1-/QDdGbWX+696wUyb4d8b3RKVZgs=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar"
   },
   "net.neoforged:neoforge:21.1.26:universal": {
     "hash": "sha1-T4r9VbOTVUZVjvbtnYQFxYiQVr4=",
@@ -2159,6 +2243,14 @@
     "hash": "sha1-bQkkkdgpful9k2JWoLvXzhaFpq8=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.45/neoforge-21.11.45-universal.jar"
   },
+  "net.neoforged:neoforge:21.11.48:universal": {
+    "hash": "sha1-gJfGOC04ZIRBSE9Y4elfmsg4rBg=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.48/neoforge-21.11.48-universal.jar"
+  },
+  "net.neoforged:neoforge:21.3.100:universal": {
+    "hash": "sha1-l84W1z0qdhGoF0tHn110A7/eIAk=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.3.100/neoforge-21.3.100-universal.jar"
+  },
   "net.neoforged:neoforge:21.3.56:universal": {
     "hash": "sha1-GDMildvbCGRWSK33KTejYapRrMQ=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.3.56/neoforge-21.3.56-universal.jar"
@@ -2479,6 +2571,14 @@
     "hash": "sha1-Thta9j1fUY1XwUDjthCZg5t36m8=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.4.158/neoforge-21.4.158-universal.jar"
   },
+  "net.neoforged:neoforge:21.4.161:universal": {
+    "hash": "sha1-txhqS68OSLCLsCPuDXGeLdzq8Sg=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.4.161/neoforge-21.4.161-universal.jar"
+  },
+  "net.neoforged:neoforge:21.5.101:universal": {
+    "hash": "sha1-pmziywfO9vpz0qB8ui0CjL2gTXo=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.5.101/neoforge-21.5.101-universal.jar"
+  },
   "net.neoforged:neoforge:21.5.74:universal": {
     "hash": "sha1-Hh2V8QyLX9Y6t5YczXHGdbh1rqo=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.5.74/neoforge-21.5.74-universal.jar"
@@ -2759,6 +2859,10 @@
     "hash": "sha1-8I5y/RumaIjbqw3T54T5qtPGETE=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.8.54/neoforge-21.8.54-universal.jar"
   },
+  "net.neoforged:neoforge:21.8.57:universal": {
+    "hash": "sha1-ln2gAW2VJ8IXDPv4RA3BEhKg0G8=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.8.57/neoforge-21.8.57-universal.jar"
+  },
   "net.neoforged:neoforge:21.8.9:universal": {
     "hash": "sha1-pAmW5dDzic7TMJJuZUVLlHJuk4I=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.8.9/neoforge-21.8.9-universal.jar"
@@ -2814,6 +2918,50 @@
   "net.neoforged:neoforge:26.1.2.112:universal": {
     "hash": "sha1-SP9k/UwUOZ1/UtskciiVTpTAt5I=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.112/neoforge-26.1.2.112-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.113:universal": {
+    "hash": "sha1-H02UzojvWH2B0DxM0Gfo8Gcw3qc=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.113/neoforge-26.1.2.113-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.114:universal": {
+    "hash": "sha1-e6SUuq1dDdZHDPOLrTGOgbKlSW8=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.114/neoforge-26.1.2.114-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.115:universal": {
+    "hash": "sha1-AOz73be39if2fj0p76MNlOb6/C8=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.115/neoforge-26.1.2.115-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.116:universal": {
+    "hash": "sha1-tldd9rco46oCsNMc5UMpbOkrkcA=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.116/neoforge-26.1.2.116-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.117:universal": {
+    "hash": "sha1-In+mn8555a4criwLllg5OSqpmrc=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.117/neoforge-26.1.2.117-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.120:universal": {
+    "hash": "sha1-8J1JC/d3gVAVG+Sb8rGePqjmRDk=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.120/neoforge-26.1.2.120-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.121:universal": {
+    "hash": "sha1-j4tqT8MkJ8EI8E/Ok2oAvYsZI7k=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.121/neoforge-26.1.2.121-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.122:universal": {
+    "hash": "sha1-3I+4gSmzCxr+YstZoEfrP4NyILg=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.122/neoforge-26.1.2.122-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.123:universal": {
+    "hash": "sha1-DPWDkUuXJ3woL1z4ZEI9lxhyEYE=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.123/neoforge-26.1.2.123-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.124:universal": {
+    "hash": "sha1-jaQWwlE15TzVbjbUyUZEcwc11yk=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.124/neoforge-26.1.2.124-universal.jar"
+  },
+  "net.neoforged:neoforge:26.1.2.125:universal": {
+    "hash": "sha1-tNTC4Z5UaPiSr8AnZ+xw18NKjRQ=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.125/neoforge-26.1.2.125-universal.jar"
   },
   "net.neoforged:neoforge:26.1.2.71:universal": {
     "hash": "sha1-L7Yeri6ntV/hfQ26acqxML6woFQ=",
@@ -3059,6 +3207,106 @@
     "hash": "sha1-VsK9WvpezwqQM9eQYnC5jHjGMFg=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.88/neoforge-26.2.0.88-universal.jar"
   },
+  "net.neoforged:neoforge:26.2.0.89:universal": {
+    "hash": "sha1-hKdydEU/v8QXxisRMsr4ppXiMQg=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.89/neoforge-26.2.0.89-universal.jar"
+  },
+  "net.neoforged:neoforge:26.2.0.90:universal": {
+    "hash": "sha1-fI7ihxH7Qeecz/bFnLQnAabGE5U=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.90/neoforge-26.2.0.90-universal.jar"
+  },
+  "net.neoforged:neoforge:26.2.0.93:universal": {
+    "hash": "sha1-bIbKyuPlzVL08jB9mA9GitiGkSY=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.93/neoforge-26.2.0.93-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.100:universal": {
+    "hash": "sha1-46hjaLXjO+agNW7zagAFwUE5k+E=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.100/neoforge-26.3.0.100-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.76:universal": {
+    "hash": "sha1-FjmT+9AnmY2NGpUfKO1bNE2WtrY=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.76/neoforge-26.3.0.76-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.77:universal": {
+    "hash": "sha1-TNZehM8k2mQNODdS3ehrMUTAtug=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.77/neoforge-26.3.0.77-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.78:universal": {
+    "hash": "sha1-vssVDJ3Ob/jLdU3d7TQBcTfCmBQ=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.78/neoforge-26.3.0.78-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.79:universal": {
+    "hash": "sha1-BWwE3osuq1RuQ3Qm3Bwty4+t/aQ=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.79/neoforge-26.3.0.79-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.80:universal": {
+    "hash": "sha1-hK15YekbEPJ5HrrVYnhSEEUx7Ew=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.80/neoforge-26.3.0.80-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.83:universal": {
+    "hash": "sha1-IyjLglBQkXCFQBpxYN9RH+qOZsE=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.83/neoforge-26.3.0.83-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.84:universal": {
+    "hash": "sha1-Ac02Vcrl5duqKEvdQKT93zaoEnY=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.84/neoforge-26.3.0.84-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.85:universal": {
+    "hash": "sha1-ootE3zpWf5lZ8K6GJLrn/VBZsLc=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.85/neoforge-26.3.0.85-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.86:universal": {
+    "hash": "sha1-JeZMT2Jx+JLOCf5p0KoayjHrapU=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.86/neoforge-26.3.0.86-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.87:universal": {
+    "hash": "sha1-gTy9rXlxdjNxhZPuvF4juqsSeBM=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.87/neoforge-26.3.0.87-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.88:universal": {
+    "hash": "sha1-voQg0mA9n9OVCB35AgvE6tYns3U=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.88/neoforge-26.3.0.88-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.89:universal": {
+    "hash": "sha1-BpjNfU9G8vZ3wAAcXgsKSiAO7d4=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.89/neoforge-26.3.0.89-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.90:universal": {
+    "hash": "sha1-aJK400RRhu1iZmlDT7kI7Mh69zw=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.90/neoforge-26.3.0.90-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.91:universal": {
+    "hash": "sha1-U5p2f0vCjjFvAXyrNnu76/XGZAo=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.91/neoforge-26.3.0.91-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.92:universal": {
+    "hash": "sha1-jNtiib7O7Ucl0YrEYXCXqJhlgp8=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.92/neoforge-26.3.0.92-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.93:universal": {
+    "hash": "sha1-57O1MxfqFwHWqZrYm6hk3EsBZis=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.93/neoforge-26.3.0.93-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.94:universal": {
+    "hash": "sha1-DcKcpnQeWpS7omhuITIe5s3if3A=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.94/neoforge-26.3.0.94-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.95:universal": {
+    "hash": "sha1-zQRCK0EqamEZH4ZQVQPlq+DtKrs=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.95/neoforge-26.3.0.95-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.97:universal": {
+    "hash": "sha1-jD8XP1uc69gjhw3yXcIvXEn/1Hc=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.97/neoforge-26.3.0.97-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.98:universal": {
+    "hash": "sha1-jVuxVHQ9RvVNxrCev2a9zagbXng=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.98/neoforge-26.3.0.98-universal.jar"
+  },
+  "net.neoforged:neoforge:26.3.0.99:universal": {
+    "hash": "sha1-IVEX56Z5o4t1+ItdQlStr/1ZZFI=",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.99/neoforge-26.3.0.99-universal.jar"
+  },
   "net.neoforged:neoform:1.20.4-20240627.114801@zip": {
     "hash": "sha1-GoXJqrxKAnK3jNynCQuAblC0EXg=",
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoform/1.20.4-20240627.114801/neoform-1.20.4-20240627.114801.zip"
@@ -3223,6 +3471,10 @@
     "hash": "sha1-jj3clkZO9/dogj5+ABpSsj3ozQo=",
     "url": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-slf4j2-impl/2.24.1/log4j-slf4j2-impl-2.24.1.jar"
   },
+  "org.apache.maven:maven-artifact:3.10.0": {
+    "hash": "sha1-J+HwGRG+O+B16hCNT+j9Wa5xfFw=",
+    "url": "https://maven.neoforged.net/releases/org/apache/maven/maven-artifact/3.10.0/maven-artifact-3.10.0.jar"
+  },
   "org.apache.maven:maven-artifact:3.8.5": {
     "hash": "sha1-RDP1DAfevvrtBVO9AGj09I1EkxM=",
     "url": "https://maven.neoforged.net/releases/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
@@ -3271,6 +3523,10 @@
     "hash": "sha1-nc4bnGmxl/RTIj5FosufoM1ItCQ=",
     "url": "https://maven.neoforged.net/releases/org/codehaus/plexus/plexus-utils/3.6.1/plexus-utils-3.6.1.jar"
   },
+  "org.codehaus.plexus:plexus-utils:3.6.2": {
+    "hash": "sha1-yOMuLwj7Og5srzTxRIzGnwd/QoI=",
+    "url": "https://maven.neoforged.net/releases/org/codehaus/plexus/plexus-utils/3.6.2/plexus-utils-3.6.2.jar"
+  },
   "org.jetbrains:annotations:22.0.0@jar": {
     "hash": "sha1-+5vryQeUx2Auc9btDLFloMZQvmI=",
     "url": "https://maven.neoforged.net/releases/org/jetbrains/annotations/22.0.0/annotations-22.0.0.jar"
@@ -3299,6 +3555,14 @@
     "hash": "sha1-0N3McI3fUno0VMlBt7kiXMg6Ff8=",
     "url": "https://maven.neoforged.net/releases/org/jline/jline-terminal/3.20.0/jline-terminal-3.20.0.jar"
   },
+  "org.jspecify:jspecify:1.0.1": {
+    "hash": "sha1-PWD9mOuK3nMAT0GVw3tjF+As89c=",
+    "url": "https://maven.neoforged.net/releases/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar"
+  },
+  "org.lwjgl:lwjgl-sdl:3.4.3": {
+    "hash": "sha1-wCFGc11v9w0HDHNTK0NeXIk6NGs=",
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-sdl/3.4.3/lwjgl-sdl-3.4.3.jar"
+  },
   "org.lwjgl:lwjgl-tinyfd:3.3.3": {
     "hash": "sha1-gtdVypSxAunKdyg7ni3EbRsV++U=",
     "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar"
@@ -3326,6 +3590,10 @@
   "org.ow2.asm:asm-analysis:9.10.1": {
     "hash": "sha1-jUnxTVH2Mssdh8iNHOr1DbDYrxs=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+  },
+  "org.ow2.asm:asm-analysis:9.11": {
+    "hash": "sha1-8193Buk+DeGcJWs+fn9D55Ko1XE=",
+    "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-analysis/9.11/asm-analysis-9.11.jar"
   },
   "org.ow2.asm:asm-analysis:9.3": {
     "hash": "sha1-SwcfIRs3w44On1mYVQGXyFk/atg=",
@@ -3363,6 +3631,10 @@
     "hash": "sha1-QinkxV/Y4Bwj+f6YhAdcxiiqzFA=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
   },
+  "org.ow2.asm:asm-commons:9.11": {
+    "hash": "sha1-B936fWzuKPYnrwvSRu8EbiThsCo=",
+    "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-commons/9.11/asm-commons-9.11.jar"
+  },
   "org.ow2.asm:asm-commons:9.3": {
     "hash": "sha1-HypDLRIS9cNSrmB9e2HcriDCCvU=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-commons/9.3/asm-commons-9.3.jar"
@@ -3398,6 +3670,10 @@
   "org.ow2.asm:asm-tree:9.10.1": {
     "hash": "sha1-4kQzKhdWTB0VckSTmahC3jWIG+I=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+  },
+  "org.ow2.asm:asm-tree:9.11": {
+    "hash": "sha1-LgKY58CYb5ThYd4m0QjHjSBUeTU=",
+    "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-tree/9.11/asm-tree-9.11.jar"
   },
   "org.ow2.asm:asm-tree:9.3": {
     "hash": "sha1-eNLs1hMYtaWM0E+yN2NsDoa3fZc=",
@@ -3435,6 +3711,10 @@
     "hash": "sha1-e7nUUOjUy/n54ECWxEu/5/uoCxU=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
   },
+  "org.ow2.asm:asm-util:9.11": {
+    "hash": "sha1-HU6IOWgQFPJTC4Whlp61sNivPdc=",
+    "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-util/9.11/asm-util-9.11.jar"
+  },
   "org.ow2.asm:asm-util:9.5@jar": {
     "hash": "sha1-ZLWh/IwbFe0u/WoGPpdryNPcX/4=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-util/9.5/asm-util-9.5.jar"
@@ -3462,6 +3742,10 @@
   "org.ow2.asm:asm:9.10.1": {
     "hash": "sha1-raIUHAzFLuj1xIzV+kzg55TyIjY=",
     "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+  },
+  "org.ow2.asm:asm:9.11": {
+    "hash": "sha1-KiyHBpHSIg65NJLIj9zTcRqw+ts=",
+    "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm/9.11/asm-9.11.jar"
   },
   "org.ow2.asm:asm:9.3": {
     "hash": "sha1-jmMA71HB2AGn7WLQfNIhrKOpBkA=",
