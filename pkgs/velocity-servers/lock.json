@@ -2728,6 +2728,41 @@
       "url": "https://fill-data.papermc.io/v1/objects/a2b59b1f68d7cff5a8b66e26de57314438c529c3debbb0c523a39b22d1d36470/velocity-4.3.2-SNAPSHOT-46.jar",
       "sha256": "a2b59b1f68d7cff5a8b66e26de57314438c529c3debbb0c523a39b22d1d36470",
       "channel": "BETA"
+    },
+    "47": {
+      "url": "https://fill-data.papermc.io/v1/objects/673acfb237536789280275ee96babcc0b25d4d9fc75449d34351b0da72fdb57f/velocity-4.3.2-SNAPSHOT-47.jar",
+      "sha256": "673acfb237536789280275ee96babcc0b25d4d9fc75449d34351b0da72fdb57f",
+      "channel": "BETA"
+    },
+    "48": {
+      "url": "https://fill-data.papermc.io/v1/objects/01e37982e92f78465c950ef6b5ebe9fd4f94f11a11868c95682b2ee99f7409bb/velocity-4.3.2-SNAPSHOT-48.jar",
+      "sha256": "01e37982e92f78465c950ef6b5ebe9fd4f94f11a11868c95682b2ee99f7409bb",
+      "channel": "BETA"
+    },
+    "49": {
+      "url": "https://fill-data.papermc.io/v1/objects/74fa2a58d9c25aaff0354ae5c20be0a63b30391f8a3d0895ed517f354e3720ee/velocity-4.3.2-SNAPSHOT-49.jar",
+      "sha256": "74fa2a58d9c25aaff0354ae5c20be0a63b30391f8a3d0895ed517f354e3720ee",
+      "channel": "BETA"
+    },
+    "50": {
+      "url": "https://fill-data.papermc.io/v1/objects/3d3934f3343743392d404d9faad6d70fb2ed1cce82833923dc63f96cca72df9a/velocity-4.3.2-SNAPSHOT-50.jar",
+      "sha256": "3d3934f3343743392d404d9faad6d70fb2ed1cce82833923dc63f96cca72df9a",
+      "channel": "BETA"
+    },
+    "51": {
+      "url": "https://fill-data.papermc.io/v1/objects/553875309c8b8a144689e5e16ab96023085bea1ad6bbf285fe6ae03b94abbc09/velocity-4.3.2-SNAPSHOT-51.jar",
+      "sha256": "553875309c8b8a144689e5e16ab96023085bea1ad6bbf285fe6ae03b94abbc09",
+      "channel": "BETA"
+    },
+    "52": {
+      "url": "https://fill-data.papermc.io/v1/objects/cef848f3cb379bc76cf5f6fd53a6c6bdde9eeb38322c1d02dd3b7d76cec58b9b/velocity-4.3.2-SNAPSHOT-52.jar",
+      "sha256": "cef848f3cb379bc76cf5f6fd53a6c6bdde9eeb38322c1d02dd3b7d76cec58b9b",
+      "channel": "BETA"
+    },
+    "53": {
+      "url": "https://fill-data.papermc.io/v1/objects/59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1/velocity-4.3.2-SNAPSHOT-53.jar",
+      "sha256": "59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1",
+      "channel": "BETA"
     }
   }
 }
